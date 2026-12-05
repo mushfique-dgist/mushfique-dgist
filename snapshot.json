@@ -1,0 +1,374 @@
+{
+ "voyager": {
+  "km": 25933504558.890427,
+  "km_s": 18.1562896,
+  "light_s": 86504.85983503437,
+  "at": "2026-12-05T20:53:00+00:00"
+ },
+ "quakes": {
+  "events": [
+   {
+    "mag": 2.6,
+    "place": "26 km ESE of Kasilof, Alaska",
+    "t": 1796420962.648
+   },
+   {
+    "mag": 6.4,
+    "place": "Fiji region",
+    "t": 1796422557.515
+   },
+   {
+    "mag": 3.0,
+    "place": "22 km NNE of Vieques, Puerto Rico",
+    "t": 1796424124.39
+   },
+   {
+    "mag": 3.2,
+    "place": "40 km SSW of Covenant Life, Alaska",
+    "t": 1796425855.914
+   },
+   {
+    "mag": 2.6,
+    "place": "4 km SSE of Pāhala, Hawaii",
+    "t": 1796427897.66
+   },
+   {
+    "mag": 3.8,
+    "place": "36 km SSW of Covenant Life, Alaska",
+    "t": 1796428249.708
+   },
+   {
+    "mag": 2.6,
+    "place": "31 km N of Paxson, Alaska",
+    "t": 1796428698.852
+   },
+   {
+    "mag": 3.7,
+    "place": "235 km WSW of Adak, Alaska",
+    "t": 1796429546.924
+   },
+   {
+    "mag": 2.6,
+    "place": "6 km E of Calumet, Oklahoma",
+    "t": 1796430436.449
+   },
+   {
+    "mag": 3.2,
+    "place": "9 km W of Anchor Point, Alaska",
+    "t": 1796432465.77
+   },
+   {
+    "mag": 2.9,
+    "place": "16 km SW of Susitna, Alaska",
+    "t": 1796432927.42
+   },
+   {
+    "mag": 4.2,
+    "place": "281 km ESE of Attu Station, Alaska",
+    "t": 1796434704.345
+   },
+   {
+    "mag": 3.9,
+    "place": "126 km S of Unalaska, Alaska",
+    "t": 1796435486.974
+   },
+   {
+    "mag": 4.3,
+    "place": "92 km NNW of Hirara, Japan",
+    "t": 1796435725.543
+   },
+   {
+    "mag": 4.5,
+    "place": "77 km SSW of Severo-Kuril’sk, Russia",
+    "t": 1796438190.262
+   },
+   {
+    "mag": 3.0,
+    "place": "12 km NNW of Wai‘ōhinu, Hawaii",
+    "t": 1796439771.85
+   },
+   {
+    "mag": 3.8,
+    "place": "38 km W of Adak, Alaska",
+    "t": 1796439849.349
+   },
+   {
+    "mag": 4.7,
+    "place": "232 km E of Lospalos, Timor Leste",
+    "t": 1796441798.309
+   },
+   {
+    "mag": 3.2,
+    "place": "249 km SE of Chiniak, Alaska",
+    "t": 1796443672.027
+   },
+   {
+    "mag": 4.9,
+    "place": "77 km ESE of Pangai, Tonga",
+    "t": 1796444142.745
+   },
+   {
+    "mag": 3.2,
+    "place": "36 km N of Cruz Bay, U.S. Virgin Islands",
+    "t": 1796449087.21
+   },
+   {
+    "mag": 6.1,
+    "place": "southern East Pacific Rise",
+    "t": 1796449775.412
+   },
+   {
+    "mag": 3.5,
+    "place": "235 km WSW of Adak, Alaska",
+    "t": 1796452761.649
+   },
+   {
+    "mag": 3.2,
+    "place": "235 km WSW of Adak, Alaska",
+    "t": 1796453991.013
+   },
+   {
+    "mag": 4.5,
+    "place": "131 km S of Severo-Kuril’sk, Russia",
+    "t": 1796454756.496
+   },
+   {
+    "mag": 4.5,
+    "place": "237 km WSW of Adak, Alaska",
+    "t": 1796457430.392
+   },
+   {
+    "mag": 3.9,
+    "place": "272 km ESE of Attu Station, Alaska",
+    "t": 1796457975.174
+   },
+   {
+    "mag": 3.7,
+    "place": "235 km WSW of Adak, Alaska",
+    "t": 1796458147.84
+   },
+   {
+    "mag": 3.2,
+    "place": "236 km WSW of Adak, Alaska",
+    "t": 1796460275.557
+   },
+   {
+    "mag": 4.5,
+    "place": "23 km W of Palora, Ecuador",
+    "t": 1796461924.372
+   },
+   {
+    "mag": 4.7,
+    "place": "South Sandwich Islands region",
+    "t": 1796462260.229
+   },
+   {
+    "mag": 4.7,
+    "place": "40 km SSE of San Mateo del Mar, Mexico",
+    "t": 1796467251.235
+   },
+   {
+    "mag": 3.3,
+    "place": "62 km NNE of Punta Cana, Dominican Republic",
+    "t": 1796471679.41
+   },
+   {
+    "mag": 3.7,
+    "place": "236 km WSW of Adak, Alaska",
+    "t": 1796474112.526
+   },
+   {
+    "mag": 4.6,
+    "place": "55 km NNE of Tocopilla, Chile",
+    "t": 1796474815.631
+   },
+   {
+    "mag": 3.8,
+    "place": "267 km ESE of Attu Station, Alaska",
+    "t": 1796475593.452
+   },
+   {
+    "mag": 4.8,
+    "place": "237 km SSE of Sarangani, Philippines",
+    "t": 1796475982.298
+   },
+   {
+    "mag": 3.3,
+    "place": "28 km WSW of Nanwalek, Alaska",
+    "t": 1796477921.406
+   },
+   {
+    "mag": 4.9,
+    "place": "96 km SE of Ozernovskiy, Russia",
+    "t": 1796478959.572
+   },
+   {
+    "mag": 3,
+    "place": "272 km WSW of Adak, Alaska",
+    "t": 1796479006.23
+   },
+   {
+    "mag": 2.6,
+    "place": "8 km E of Pāhala, Hawaii",
+    "t": 1796480459.38
+   },
+   {
+    "mag": 4.1,
+    "place": "281 km ESE of Attu Station, Alaska",
+    "t": 1796481475.188
+   },
+   {
+    "mag": 3.3,
+    "place": "9 km WSW of Manhattan Beach, CA",
+    "t": 1796483779.88
+   },
+   {
+    "mag": 4.5,
+    "place": "83 km SSE of Mil’kovo, Russia",
+    "t": 1796485513.519
+   },
+   {
+    "mag": 4.1,
+    "place": "184 km ESE of Labasa, Fiji",
+    "t": 1796489343.935
+   },
+   {
+    "mag": 2.8,
+    "place": "10 km WSW of Manhattan Beach, CA",
+    "t": 1796489458.05
+   },
+   {
+    "mag": 4.3,
+    "place": "19 km W of Ashkāsham, Afghanistan",
+    "t": 1796495984.382
+   },
+   {
+    "mag": 4.8,
+    "place": "south of the Kermadec Islands",
+    "t": 1796498557.15
+   },
+   {
+    "mag": 2.7,
+    "place": "52 km ENE of Pedro Bay, Alaska",
+    "t": 1796499780.78
+   },
+   {
+    "mag": 2.6,
+    "place": "13 km NNE of Susitna North, Alaska",
+    "t": 1796501714.806
+   },
+   {
+    "mag": 4.6,
+    "place": "103 km NNE of Tatsugō, Japan",
+    "t": 1796502518.763
+   }
+  ],
+  "at": "2026-12-05T20:53:00+00:00"
+ },
+ "kp": {
+  "kp": 1.67,
+  "time": "2026-12-05T20:47:00",
+  "at": "2026-12-05T20:53:00+00:00"
+ },
+ "weather": {
+  "time": "2026-12-06T05:45",
+  "interval": 900,
+  "temperature_2m": 11.7,
+  "weather_code": 2,
+  "cloud_cover": 69,
+  "precipitation": 0.0,
+  "rain": 0.0,
+  "snowfall": 0.0,
+  "is_day": 0,
+  "wind_speed_10m": 4.0,
+  "utc_offset_seconds": 32400,
+  "tz_abbr": "GMT+9",
+  "sunrise": "2026-12-06T07:21",
+  "sunset": "2026-12-06T17:12",
+  "at": "2026-12-05T20:53:00+00:00"
+ },
+ "air": {
+  "us_aqi": 60,
+  "pm2_5": 1.3,
+  "pm10": 1.3,
+  "at": "2026-12-05T20:53:00+00:00"
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Learning to Learn Experiential Knowledge",
+    "id": "2612.06319v1"
+   },
+   {
+    "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+    "id": "2612.06311v1"
+   },
+   {
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "id": "2612.06308v1"
+   },
+   {
+    "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+    "id": "2612.06309v1"
+   },
+   {
+    "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+    "id": "2612.06305v1"
+   },
+   {
+    "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+    "id": "2612.06303v1"
+   },
+   {
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "id": "2612.06302v1"
+   },
+   {
+    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+    "id": "2612.06298v1"
+   },
+   {
+    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+    "id": "2612.06289v1"
+   },
+   {
+    "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+    "id": "2612.06281v1"
+   },
+   {
+    "title": "Not Every Token Deserves Softmax",
+    "id": "2612.06276v1"
+   },
+   {
+    "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+    "id": "2612.06251v1"
+   },
+   {
+    "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+    "id": "2612.06243v1"
+   },
+   {
+    "title": "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development",
+    "id": "2612.06239v1"
+   }
+  ],
+  "at": "2026-12-05T20:53:00+00:00"
+ },
+ "location": {
+  "city": "Daegu",
+  "country": "South Korea",
+  "country_code": "KR",
+  "lat": 35.6965,
+  "lon": 128.456,
+  "tz": "Asia/Seoul",
+  "population": 2400000,
+  "elevation": 60,
+  "dgist": true,
+  "campus": {
+   "zone": "dorms"
+  },
+  "source": "phone",
+  "reported": "2026-12-04T14:05:11+00:00"
+ },
+ "at": "2026-12-05T20:53:00+00:00"
+}
