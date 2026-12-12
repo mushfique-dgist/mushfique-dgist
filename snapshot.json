@@ -1,0 +1,310 @@
+{
+ "voyager": {
+  "km": 25943056636.954952,
+  "km_s": 15.3079917,
+  "light_s": 86536.72213780292,
+  "at": "2026-12-12T11:28:00+00:00"
+ },
+ "quakes": {
+  "events": [
+   {
+    "mag": 2.7,
+    "place": "8 km NNW of Minto, Alaska",
+    "t": 1796990049.865
+   },
+   {
+    "mag": 4.3,
+    "place": "56 km SW of Ashkāsham, Afghanistan",
+    "t": 1796991751.722
+   },
+   {
+    "mag": 2.5,
+    "place": "8 km NW of Pinnacles, CA",
+    "t": 1796993246.2
+   },
+   {
+    "mag": 5,
+    "place": "77 km ENE of Mutsu, Japan",
+    "t": 1796993902.665
+   },
+   {
+    "mag": 5.1,
+    "place": "238 km W of Adak, Alaska",
+    "t": 1796995200.264
+   },
+   {
+    "mag": 2.9,
+    "place": "100 km W of Akhiok, Alaska",
+    "t": 1797000173.11
+   },
+   {
+    "mag": 2.6,
+    "place": "88 km SSE of Port Graham, Alaska",
+    "t": 1797001724.912
+   },
+   {
+    "mag": 3,
+    "place": "83 km ESE of Egegik, Alaska",
+    "t": 1797002987.918
+   },
+   {
+    "mag": 5,
+    "place": "104 km E of Tomioka, Japan",
+    "t": 1797004409.259
+   },
+   {
+    "mag": 4,
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "t": 1797004962.973
+   },
+   {
+    "mag": 2.9,
+    "place": "2 km NNW of Little America, Wyoming",
+    "t": 1797006080.97
+   },
+   {
+    "mag": 4.9,
+    "place": "120 km SSE of Sarangani, Philippines",
+    "t": 1797006295.582
+   },
+   {
+    "mag": 4.7,
+    "place": "145 km S of Isangel, Vanuatu",
+    "t": 1797015734.164
+   },
+   {
+    "mag": 4.4,
+    "place": "74 km NNE of Maketu, New Zealand",
+    "t": 1797016497.393
+   },
+   {
+    "mag": 4.1,
+    "place": "289 km ESE of Attu Station, Alaska",
+    "t": 1797018277.487
+   },
+   {
+    "mag": 2.7,
+    "place": "73 km E of Port Alsworth, Alaska",
+    "t": 1797018346.027
+   },
+   {
+    "mag": 3.4,
+    "place": "4 km W of Minto, Alaska",
+    "t": 1797019687.711
+   },
+   {
+    "mag": 2.9,
+    "place": "15 km S of Susitna North, Alaska",
+    "t": 1797019773.497
+   },
+   {
+    "mag": 2.6,
+    "place": "13 km NW of Puerto Real, Puerto Rico",
+    "t": 1797026000.99
+   },
+   {
+    "mag": 2.6,
+    "place": "60 km S of Glacier View, Alaska",
+    "t": 1797028882.369
+   },
+   {
+    "mag": 3.8,
+    "place": "29 km NNW of Valparaíso, Chile",
+    "t": 1797031616.881
+   },
+   {
+    "mag": 4.1,
+    "place": "36 km W of Adak, Alaska",
+    "t": 1797034457.736
+   },
+   {
+    "mag": 2.6,
+    "place": "36 km SE of Malaga, New Mexico",
+    "t": 1797036644.191
+   },
+   {
+    "mag": 3,
+    "place": "85 km WSW of Karluk, Alaska",
+    "t": 1797038158.402
+   },
+   {
+    "mag": 5,
+    "place": "178 km NW of Tobelo, Indonesia",
+    "t": 1797038431.651
+   },
+   {
+    "mag": 4.3,
+    "place": "96 km WSW of San Antonio de los Cobres, Argentina",
+    "t": 1797040997.396
+   },
+   {
+    "mag": 3.4,
+    "place": "39 km ESE of Boca de Yuma, Dominican Republic",
+    "t": 1797041259.61
+   },
+   {
+    "mag": 3.5,
+    "place": "23 km SSW of Larsen Bay, Alaska",
+    "t": 1797042020.924
+   },
+   {
+    "mag": 4.6,
+    "place": "247 km SSW of Cilacap, Indonesia",
+    "t": 1797045935.187
+   },
+   {
+    "mag": 4.7,
+    "place": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+    "t": 1797058884.758
+   },
+   {
+    "mag": 2.5,
+    "place": "143 km ESE of Chignik, Alaska",
+    "t": 1797059095.331
+   },
+   {
+    "mag": 4.8,
+    "place": "29 km SW of San Luqueño, Mexico",
+    "t": 1797062360.916
+   },
+   {
+    "mag": 2.9,
+    "place": "68 km SSW of Kaktovik, Alaska",
+    "t": 1797063217.231
+   },
+   {
+    "mag": 4.6,
+    "place": "179 km NW of Tobelo, Indonesia",
+    "t": 1797063456.287
+   },
+   {
+    "mag": 2.7,
+    "place": "28 km NW of Petersville, Alaska",
+    "t": 1797064506.259
+   },
+   {
+    "mag": 2.8,
+    "place": "212 km WNW of Bandon, Oregon",
+    "t": 1797065027.853
+   },
+   {
+    "mag": 2.6,
+    "place": "38 km SSE of Pedro Bay, Alaska",
+    "t": 1797065248.62
+   },
+   {
+    "mag": 2.5,
+    "place": "77 km E of Maneadero, B.C., MX",
+    "t": 1797067000.14
+   },
+   {
+    "mag": 4.9,
+    "place": "12 km ESE of Bukid, Philippines",
+    "t": 1797067667.617
+   }
+  ],
+  "at": "2026-12-12T11:28:00+00:00"
+ },
+ "kp": {
+  "kp": 0.67,
+  "time": "2026-12-12T11:23:00",
+  "at": "2026-12-12T11:28:00+00:00"
+ },
+ "weather": {
+  "time": "2026-12-12T20:15",
+  "interval": 900,
+  "temperature_2m": 4.0,
+  "weather_code": 1,
+  "cloud_cover": 35,
+  "precipitation": 0.0,
+  "rain": 0.0,
+  "snowfall": 0.0,
+  "is_day": 0,
+  "wind_speed_10m": 8.6,
+  "utc_offset_seconds": 32400,
+  "tz_abbr": "GMT+9",
+  "sunrise": "2026-12-12T07:26",
+  "sunset": "2026-12-12T17:13",
+  "at": "2026-12-12T11:28:00+00:00"
+ },
+ "air": {
+  "us_aqi": 74,
+  "pm2_5": 25.4,
+  "pm10": 25.6,
+  "at": "2026-12-12T11:28:00+00:00"
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "id": "2612.17344v1"
+   },
+   {
+    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "id": "2612.17340v1"
+   },
+   {
+    "title": "A reliable AI-powered Kaplan-Meier estimator",
+    "id": "2612.17321v1"
+   },
+   {
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "id": "2612.17319v1"
+   },
+   {
+    "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+    "id": "2612.17314v1"
+   },
+   {
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "id": "2612.17312v1"
+   },
+   {
+    "title": "Random Splits Overstate Knowledge Tracing",
+    "id": "2612.17303v1"
+   },
+   {
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "id": "2612.17284v1"
+   },
+   {
+    "title": "Learning Acoustic Scene Decomposition",
+    "id": "2612.17263v1"
+   },
+   {
+    "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+    "id": "2612.17260v1"
+   },
+   {
+    "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+    "id": "2612.17256v1"
+   },
+   {
+    "title": "Which SDE Does Bridge Matching Learn from Time Series?",
+    "id": "2612.17252v1"
+   },
+   {
+    "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
+    "id": "2612.17247v1"
+   },
+   {
+    "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+    "id": "2612.17228v1"
+   }
+  ],
+  "at": "2026-12-12T11:28:00+00:00"
+ },
+ "location": {
+  "city": "Daegu",
+  "country": "South Korea",
+  "country_code": "KR",
+  "lat": 35.6965,
+  "lon": 128.456,
+  "tz": "Asia/Seoul",
+  "population": 2400000,
+  "elevation": 60,
+  "dgist": true,
+  "source": "default"
+ },
+ "at": "2026-12-12T11:28:00+00:00"
+}
