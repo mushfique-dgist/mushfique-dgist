@@ -1,0 +1,339 @@
+{
+ "voyager": {
+  "km": 25951477439.71111,
+  "km_s": 12.290421,
+  "light_s": 86564.81091232492,
+  "at": "2026-12-19T13:03:00+00:00"
+ },
+ "quakes": {
+  "events": [
+   {
+    "mag": 4.9,
+    "place": "100 km SSE of Lorengau, Papua New Guinea",
+    "t": 1797600231.558
+   },
+   {
+    "mag": 3,
+    "place": "6 km WNW of Loving, New Mexico",
+    "t": 1797600815.131
+   },
+   {
+    "mag": 2.5,
+    "place": "9 km ESE of Lopez Point, CA",
+    "t": 1797601185.62
+   },
+   {
+    "mag": 4.5,
+    "place": "11 km SW of Ha, Bhutan",
+    "t": 1797603633.848
+   },
+   {
+    "mag": 4.5,
+    "place": "90 km WNW of San Antonio de los Cobres, Argentina",
+    "t": 1797603858.411
+   },
+   {
+    "mag": 2.7,
+    "place": "129 km NE of Chalkyitsik, Alaska",
+    "t": 1797606422.453
+   },
+   {
+    "mag": 4.3,
+    "place": "32 km ESE of Yokohama, Japan",
+    "t": 1797606741.291
+   },
+   {
+    "mag": 2.6,
+    "place": "15 km NNW of Old Harbor, Alaska",
+    "t": 1797609414.514
+   },
+   {
+    "mag": 2.9,
+    "place": "77 km N of San Juan, Puerto Rico",
+    "t": 1797610490.74
+   },
+   {
+    "mag": 2.8,
+    "place": "9 km NE of Gilroy, CA",
+    "t": 1797611817.59
+   },
+   {
+    "mag": 3.2,
+    "place": "12 km SW of Estacion Coahuila, B.C., MX",
+    "t": 1797612036.87
+   },
+   {
+    "mag": 2.5,
+    "place": "11 km ESE of Talkeetna, Alaska",
+    "t": 1797616277.603
+   },
+   {
+    "mag": 4.5,
+    "place": "123 km WSW of Gorontalo, Indonesia",
+    "t": 1797617002.303
+   },
+   {
+    "mag": 4.3,
+    "place": "south of the Fiji Islands",
+    "t": 1797618541.169
+   },
+   {
+    "mag": 4.4,
+    "place": "294 km ESE of Attu Station, Alaska",
+    "t": 1797620608.024
+   },
+   {
+    "mag": 4.4,
+    "place": "114 km S of Gambiran Satu, Indonesia",
+    "t": 1797621394.912
+   },
+   {
+    "mag": 4.4,
+    "place": "66 km ENE of Shikotan, Russia",
+    "t": 1797622642.089
+   },
+   {
+    "mag": 5.5,
+    "place": "central Mid-Atlantic Ridge",
+    "t": 1797622975.555
+   },
+   {
+    "mag": 3.2,
+    "place": "73 km N of San Juan, Puerto Rico",
+    "t": 1797627380.0
+   },
+   {
+    "mag": 3.2,
+    "place": "35 km SE of Mina, Nevada",
+    "t": 1797627455.09
+   },
+   {
+    "mag": 4.5,
+    "place": "123 km SW of Puerto Madero, Mexico",
+    "t": 1797631527.314
+   },
+   {
+    "mag": 5,
+    "place": "57 km WSW of Puerto Madero, Mexico",
+    "t": 1797631883.794
+   },
+   {
+    "mag": 5.6,
+    "place": "244 km N of Saipan, Northern Mariana Islands",
+    "t": 1797632892.078
+   },
+   {
+    "mag": 5.1,
+    "place": "100 km W of El Aguilar, Argentina",
+    "t": 1797633497.823
+   },
+   {
+    "mag": 5,
+    "place": "central Mid-Atlantic Ridge",
+    "t": 1797634813.875
+   },
+   {
+    "mag": 4.9,
+    "place": "17 km WSW of Charikar, Afghanistan",
+    "t": 1797636092.707
+   },
+   {
+    "mag": 2.6,
+    "place": "27 km N of Chickaloon, Alaska",
+    "t": 1797636179.82
+   },
+   {
+    "mag": 4.6,
+    "place": "16 km S of Nyaungdon, Burma (Myanmar)",
+    "t": 1797652835.529
+   },
+   {
+    "mag": 5.3,
+    "place": "45 km SSE of Champerico, Guatemala",
+    "t": 1797653551.922
+   },
+   {
+    "mag": 5.5,
+    "place": "56 km S of Champerico, Guatemala",
+    "t": 1797656206.701
+   },
+   {
+    "mag": 4.5,
+    "place": "44 km SSE of Champerico, Guatemala",
+    "t": 1797658973.637
+   },
+   {
+    "mag": 5.7,
+    "place": "252 km SE of Masohi, Indonesia",
+    "t": 1797660181.622
+   },
+   {
+    "mag": 4.4,
+    "place": "29 km ENE of Palekastro, Greece",
+    "t": 1797661019.489
+   },
+   {
+    "mag": 4.5,
+    "place": "170 km ESE of Kimbe, Papua New Guinea",
+    "t": 1797668579.141
+   },
+   {
+    "mag": 4.6,
+    "place": "43 km SE of Astypálaia, Greece",
+    "t": 1797669045.439
+   },
+   {
+    "mag": 2.9,
+    "place": "75 km S of Ugashik, Alaska",
+    "t": 1797671056.617
+   },
+   {
+    "mag": 3.0,
+    "place": "72 km N of San Juan, Puerto Rico",
+    "t": 1797671115.59
+   },
+   {
+    "mag": 2.7,
+    "place": "7 km ESE of Quilcene, Washington",
+    "t": 1797672029.65
+   },
+   {
+    "mag": 2.5,
+    "place": "22 km ENE of Yakutat, Alaska",
+    "t": 1797674903.702
+   },
+   {
+    "mag": 2.6,
+    "place": "41 km S of Halibut Cove, Alaska",
+    "t": 1797676367.175
+   },
+   {
+    "mag": 3.6,
+    "place": "6 km ENE of Simi Valley, CA",
+    "t": 1797676449.09
+   },
+   {
+    "mag": 3.2,
+    "place": "43 km NW of Elfin Cove, Alaska",
+    "t": 1797677118.836
+   },
+   {
+    "mag": 2.6,
+    "place": "17 km S of Rancho Palos Verdes, CA",
+    "t": 1797680044.31
+   },
+   {
+    "mag": 2.5,
+    "place": "14 km SW of Hope, Alaska",
+    "t": 1797683403.042
+   }
+  ],
+  "at": "2026-12-19T13:03:00+00:00"
+ },
+ "kp": {
+  "kp": 0.0,
+  "time": "2026-12-19T12:59:00",
+  "at": "2026-12-19T13:03:00+00:00"
+ },
+ "weather": {
+  "time": "2026-12-19T22:00",
+  "interval": 900,
+  "temperature_2m": 0.3,
+  "weather_code": 3,
+  "cloud_cover": 82,
+  "precipitation": 0.0,
+  "rain": 0.0,
+  "snowfall": 0.0,
+  "is_day": 0,
+  "wind_speed_10m": 14.8,
+  "utc_offset_seconds": 32400,
+  "tz_abbr": "GMT+9",
+  "sunrise": "2026-12-19T07:30",
+  "sunset": "2026-12-19T17:15",
+  "at": "2026-12-19T13:03:00+00:00"
+ },
+ "air": {
+  "us_aqi": 60,
+  "pm2_5": 9.8,
+  "pm10": 10.8,
+  "at": "2026-12-19T13:03:00+00:00"
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "id": "2612.29447v1"
+   },
+   {
+    "title": "Joint Discrete Diffusion",
+    "id": "2612.29437v1"
+   },
+   {
+    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+    "id": "2612.29435v1"
+   },
+   {
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "id": "2612.29429v1"
+   },
+   {
+    "title": "Executable annotations of SAE features",
+    "id": "2612.29416v1"
+   },
+   {
+    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "id": "2612.29415v1"
+   },
+   {
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "id": "2612.29405v1"
+   },
+   {
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "id": "2612.29403v1"
+   },
+   {
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "id": "2612.29399v1"
+   },
+   {
+    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+    "id": "2612.29398v1"
+   },
+   {
+    "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+    "id": "2612.29397v1"
+   },
+   {
+    "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+    "id": "2612.29390v1"
+   },
+   {
+    "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+    "id": "2612.29385v1"
+   },
+   {
+    "title": "WAMology: What Matters in World Action Modeling",
+    "id": "2612.29375v1"
+   }
+  ],
+  "at": "2026-12-19T13:03:00+00:00"
+ },
+ "location": {
+  "city": "Daegu",
+  "country": "South Korea",
+  "country_code": "KR",
+  "lat": 35.6965,
+  "lon": 128.456,
+  "tz": "Asia/Seoul",
+  "population": 2400000,
+  "elevation": 60,
+  "dgist": true,
+  "campus": {
+   "zone": "dorms"
+  },
+  "source": "phone",
+  "reported": "2026-12-19T13:03:20+00:00"
+ },
+ "at": "2026-12-19T13:03:00+00:00"
+}
