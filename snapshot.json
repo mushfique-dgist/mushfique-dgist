@@ -1,0 +1,349 @@
+{
+ "voyager": {
+  "km": 25958058800.334637,
+  "km_s": 9.3650473,
+  "light_s": 86586.76396834051,
+  "at": "2026-12-26T14:01:00+00:00"
+ },
+ "quakes": {
+  "events": [
+   {
+    "mag": 2.7,
+    "place": "77 km E of Chiniak, Alaska",
+    "t": 1798208464.987
+   },
+   {
+    "mag": 4.5,
+    "place": "74 km E of Kyzyl-Eshme, Kyrgyzstan",
+    "t": 1798210002.817
+   },
+   {
+    "mag": 4.9,
+    "place": "135 km SW of Puerto Madero, Mexico",
+    "t": 1798211896.354
+   },
+   {
+    "mag": 2.6,
+    "place": "112 km E of Chignik, Alaska",
+    "t": 1798212158.472
+   },
+   {
+    "mag": 4,
+    "place": "37 km E of Yakutat, Alaska",
+    "t": 1798213596.805
+   },
+   {
+    "mag": 4.1,
+    "place": "35 km E of Yakutat, Alaska",
+    "t": 1798213654.0
+   },
+   {
+    "mag": 4,
+    "place": "3 km N of Gugeşti, Romania",
+    "t": 1798213991.614
+   },
+   {
+    "mag": 3.7,
+    "place": "41 km E of Yakutat, Alaska",
+    "t": 1798214224.284
+   },
+   {
+    "mag": 3.6,
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "t": 1798214918.057
+   },
+   {
+    "mag": 3.4,
+    "place": "298 km ESE of Attu Station, Alaska",
+    "t": 1798215518.342
+   },
+   {
+    "mag": 3.5,
+    "place": "5 km SW of Alamo, CA",
+    "t": 1798215746.04
+   },
+   {
+    "mag": 3,
+    "place": "13 km S of Fern Forest, Hawaii",
+    "t": 1798215941.87
+   },
+   {
+    "mag": 2.7,
+    "place": "42 km E of Yakutat, Alaska",
+    "t": 1798216017.567
+   },
+   {
+    "mag": 2.7,
+    "place": "47 km E of Yakutat, Alaska",
+    "t": 1798217581.333
+   },
+   {
+    "mag": 2.9,
+    "place": "3 km NE of San Ramon, CA",
+    "t": 1798217619.8
+   },
+   {
+    "mag": 2.7,
+    "place": "5 km NW of Knik-Fairview, Alaska",
+    "t": 1798218022.378
+   },
+   {
+    "mag": 2.6,
+    "place": "15 km WNW of Nikiski, Alaska",
+    "t": 1798218810.306
+   },
+   {
+    "mag": 2.5,
+    "place": "23 km SW of Jal, New Mexico",
+    "t": 1798220527.02
+   },
+   {
+    "mag": 4,
+    "place": "157 km NW of Lorino, Russia",
+    "t": 1798221088.311
+   },
+   {
+    "mag": 4.0,
+    "place": "168 km NNW of The Valley, Anguilla",
+    "t": 1798222593.73
+   },
+   {
+    "mag": 2.7,
+    "place": "29 km N of Cruz Bay, U.S. Virgin Islands",
+    "t": 1798224231.69
+   },
+   {
+    "mag": 3.4,
+    "place": "113 km NNE of Vieques, Puerto Rico",
+    "t": 1798226147.08
+   },
+   {
+    "mag": 4.1,
+    "place": "95 km W of El Aguilar, Argentina",
+    "t": 1798226623.912
+   },
+   {
+    "mag": 2.7,
+    "place": "60 km E of Cantwell, Alaska",
+    "t": 1798226988.651
+   },
+   {
+    "mag": 2.5,
+    "place": "9 km ENE of Honaunau-Napoopoo, Hawaii",
+    "t": 1798228797.53
+   },
+   {
+    "mag": 4.3,
+    "place": "288 km WSW of Tual, Indonesia",
+    "t": 1798229958.161
+   },
+   {
+    "mag": 4.4,
+    "place": "230 km E of Levuka, Fiji",
+    "t": 1798233855.348
+   },
+   {
+    "mag": 5.5,
+    "place": "199 km N of Palu, Indonesia",
+    "t": 1798235543.612
+   },
+   {
+    "mag": 4.4,
+    "place": "280 km ESE of Attu Station, Alaska",
+    "t": 1798237998.042
+   },
+   {
+    "mag": 2.6,
+    "place": "40 km N of Petersville, Alaska",
+    "t": 1798239831.856
+   },
+   {
+    "mag": 4.6,
+    "place": "23 km SE of Kushima, Japan",
+    "t": 1798250036.838
+   },
+   {
+    "mag": 2.8,
+    "place": "71 km SSE of Kokhanok, Alaska",
+    "t": 1798252556.185
+   },
+   {
+    "mag": 2.6,
+    "place": "13 km W of Stanton, Texas",
+    "t": 1798252990.269
+   },
+   {
+    "mag": 4.1,
+    "place": "127 km NNE of Lospalos, Timor Leste",
+    "t": 1798253231.85
+   },
+   {
+    "mag": 2.6,
+    "place": "67 km SE of Adak, Alaska",
+    "t": 1798253665.661
+   },
+   {
+    "mag": 2.6,
+    "place": "43 km E of Yakutat, Alaska",
+    "t": 1798254305.926
+   },
+   {
+    "mag": 4.2,
+    "place": "50 km NNW of Yonakuni, Japan",
+    "t": 1798256809.548
+   },
+   {
+    "mag": 4.6,
+    "place": "183 km SE of Gizo, Solomon Islands",
+    "t": 1798261502.791
+   },
+   {
+    "mag": 2.7,
+    "place": "47 km WNW of Anchor Point, Alaska",
+    "t": 1798262053.069
+   },
+   {
+    "mag": 2.5,
+    "place": "68 km SSW of False Pass, Alaska",
+    "t": 1798267108.144
+   },
+   {
+    "mag": 4.4,
+    "place": "20 km SSW of Púcuro, Panama",
+    "t": 1798269468.28
+   },
+   {
+    "mag": 4.9,
+    "place": "Mid-Indian Ridge",
+    "t": 1798270899.381
+   },
+   {
+    "mag": 4.6,
+    "place": "49 km NNE of Chamba, India",
+    "t": 1798275365.974
+   },
+   {
+    "mag": 5.1,
+    "place": "0 km WNW of Yunjin, China",
+    "t": 1798275487.116
+   },
+   {
+    "mag": 3.7,
+    "place": "2 km SSE of Ridgely, Tennessee",
+    "t": 1798279851.16
+   },
+   {
+    "mag": 2.8,
+    "place": "88 km SSW of Alberto Oviedo Mota, B.C., MX",
+    "t": 1798283457.62
+   }
+  ],
+  "at": "2026-12-26T14:01:00+00:00"
+ },
+ "kp": {
+  "kp": 0.33,
+  "time": "2026-12-26T13:57:00",
+  "at": "2026-12-26T14:01:00+00:00"
+ },
+ "weather": {
+  "time": "2026-12-26T23:00",
+  "interval": 900,
+  "temperature_2m": -7.8,
+  "weather_code": 0,
+  "cloud_cover": 2,
+  "precipitation": 0.0,
+  "rain": 0.0,
+  "snowfall": 0.0,
+  "is_day": 0,
+  "wind_speed_10m": 9.0,
+  "utc_offset_seconds": 32400,
+  "tz_abbr": "GMT+9",
+  "sunrise": "2026-12-26T07:34",
+  "sunset": "2026-12-26T17:19",
+  "at": "2026-12-26T14:01:00+00:00"
+ },
+ "air": {
+  "us_aqi": 34,
+  "pm2_5": 7.9,
+  "pm10": 9.4,
+  "at": "2026-12-26T14:01:00+00:00"
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "id": "2612.41432v1"
+   },
+   {
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "id": "2612.41428v1"
+   },
+   {
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "id": "2612.41421v1"
+   },
+   {
+    "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+    "id": "2612.41420v1"
+   },
+   {
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "id": "2612.41404v1"
+   },
+   {
+    "title": "Improved Analysis of Stein Variational Gradient Descent",
+    "id": "2612.41400v1"
+   },
+   {
+    "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+    "id": "2612.41338v1"
+   },
+   {
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "id": "2612.41334v1"
+   },
+   {
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "id": "2612.41317v1"
+   },
+   {
+    "title": "cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning",
+    "id": "2612.41309v1"
+   },
+   {
+    "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+    "id": "2612.41298v1"
+   },
+   {
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "id": "2612.41276v1"
+   },
+   {
+    "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+    "id": "2612.41272v1"
+   },
+   {
+    "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+    "id": "2612.41268v1"
+   }
+  ],
+  "at": "2026-12-26T14:01:00+00:00"
+ },
+ "location": {
+  "city": "Daegu",
+  "country": "South Korea",
+  "country_code": "KR",
+  "lat": 35.6965,
+  "lon": 128.456,
+  "tz": "Asia/Seoul",
+  "population": 2400000,
+  "elevation": 60,
+  "dgist": true,
+  "campus": {
+   "zone": "dorms"
+  },
+  "source": "phone",
+  "reported": "2026-12-26T14:01:51+00:00"
+ },
+ "at": "2026-12-26T14:01:00+00:00"
+}
