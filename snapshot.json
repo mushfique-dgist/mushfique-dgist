@@ -1,0 +1,319 @@
+{
+ "voyager": {
+  "km": 25962801400.1566,
+  "km_s": 6.5944413,
+  "light_s": 86602.58357852552,
+  "at": "2027-01-02T11:18:00+00:00"
+ },
+ "quakes": {
+  "events": [
+   {
+    "mag": 2.5,
+    "place": "22 km SSW of Petersville, Alaska",
+    "t": 1798811244.237
+   },
+   {
+    "mag": 2.5,
+    "place": "59 km WNW of Nanwalek, Alaska",
+    "t": 1798811919.544
+   },
+   {
+    "mag": 3.1,
+    "place": "58 km SSE of King Salmon, Alaska",
+    "t": 1798813166.333
+   },
+   {
+    "mag": 2.8,
+    "place": "58 km S of Whites City, New Mexico",
+    "t": 1798814100.298
+   },
+   {
+    "mag": 2.6,
+    "place": "4 km WNW of Ridgeway, Alaska",
+    "t": 1798814687.613
+   },
+   {
+    "mag": 2.7,
+    "place": "27 km NNE of Point Possession, Alaska",
+    "t": 1798821307.313
+   },
+   {
+    "mag": 2.5,
+    "place": "17 km SW of Toms Place, CA",
+    "t": 1798822507.79
+   },
+   {
+    "mag": 2.5,
+    "place": "20 km NW of Ferndale, CA",
+    "t": 1798822942.23
+   },
+   {
+    "mag": 4.5,
+    "place": "south of the Fiji Islands",
+    "t": 1798825149.12
+   },
+   {
+    "mag": 4.5,
+    "place": "92 km SE of Vilyuchinsk, Russia",
+    "t": 1798832621.417
+   },
+   {
+    "mag": 4,
+    "place": "78 km N of Culebra, Puerto Rico",
+    "t": 1798833188.13
+   },
+   {
+    "mag": 4.5,
+    "place": "9 km N of Coihueco, Chile",
+    "t": 1798833314.614
+   },
+   {
+    "mag": 3.1,
+    "place": "64 km NNE of Punta Cana, Dominican Republic",
+    "t": 1798835361.87
+   },
+   {
+    "mag": 5.2,
+    "place": "117 km SSE of Pangai, Tonga",
+    "t": 1798835732.406
+   },
+   {
+    "mag": 4,
+    "place": "63 km SW of Yonakuni, Japan",
+    "t": 1798836570.637
+   },
+   {
+    "mag": 3.4,
+    "place": "98 km S of King Cove, Alaska",
+    "t": 1798837931.879
+   },
+   {
+    "mag": 4.5,
+    "place": "8 km SSE of Piedecuesta, Colombia",
+    "t": 1798838211.422
+   },
+   {
+    "mag": 2.8,
+    "place": "54 km W of Nanwalek, Alaska",
+    "t": 1798839098.708
+   },
+   {
+    "mag": 3.9,
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "t": 1798839482.239
+   },
+   {
+    "mag": 3.9,
+    "place": "77 km N of Culebra, Puerto Rico",
+    "t": 1798839832.6
+   },
+   {
+    "mag": 4.9,
+    "place": "202 km NW of Oula Xiuma, China",
+    "t": 1798840072.44
+   },
+   {
+    "mag": 3.3,
+    "place": "193 km SE of Chignik, Alaska",
+    "t": 1798840916.44
+   },
+   {
+    "mag": 5.4,
+    "place": "80 km WNW of Kirakira, Solomon Islands",
+    "t": 1798843413.385
+   },
+   {
+    "mag": 3.1,
+    "place": "106 km N of Suárez, Puerto Rico",
+    "t": 1798843449.2
+   },
+   {
+    "mag": 3.0,
+    "place": "8 km WSW of Hermosa Beach, CA",
+    "t": 1798843501.89
+   },
+   {
+    "mag": 2.7,
+    "place": "72 km SE of Denali National Park, Alaska",
+    "t": 1798846439.418
+   },
+   {
+    "mag": 4.9,
+    "place": "19 km NNE of Nanxi, China",
+    "t": 1798847111.201
+   },
+   {
+    "mag": 3.5,
+    "place": "112 km ESE of Yakutat, Alaska",
+    "t": 1798856437.616
+   },
+   {
+    "mag": 5.1,
+    "place": "Southwest Indian Ridge",
+    "t": 1798864558.015
+   },
+   {
+    "mag": 4.6,
+    "place": "203 km S of Burica, Panama",
+    "t": 1798866233.849
+   },
+   {
+    "mag": 2.9,
+    "place": "229 km SE of Chiniak, Alaska",
+    "t": 1798868868.345
+   },
+   {
+    "mag": 3.8,
+    "place": "13 km NE of Walker Lake, Nevada",
+    "t": 1798871889.478
+   },
+   {
+    "mag": 2.8,
+    "place": "47 km SSE of Perryville, Alaska",
+    "t": 1798872896.625
+   },
+   {
+    "mag": 4.1,
+    "place": "6 km NE of Salisbury, Dominica",
+    "t": 1798875686.707
+   },
+   {
+    "mag": 4.1,
+    "place": "153 km SSE of Shima, Japan",
+    "t": 1798876955.124
+   },
+   {
+    "mag": 4.6,
+    "place": "Southwest Indian Ridge",
+    "t": 1798879687.479
+   },
+   {
+    "mag": 4.6,
+    "place": "Southwest Indian Ridge",
+    "t": 1798879852.222
+   },
+   {
+    "mag": 2.7,
+    "place": "58 km E of Chenega, Alaska",
+    "t": 1798879917.542
+   },
+   {
+    "mag": 4.9,
+    "place": "13 km W of Pataypampa, Peru",
+    "t": 1798880381.927
+   },
+   {
+    "mag": 2.6,
+    "place": "11 km N of Bay Point, CA",
+    "t": 1798881934.64
+   }
+  ],
+  "at": "2027-01-02T11:18:00+00:00"
+ },
+ "kp": {
+  "kp": 1.0,
+  "time": "2027-01-02T11:13:00",
+  "at": "2027-01-02T11:18:00+00:00"
+ },
+ "weather": {
+  "time": "2027-01-02T20:15",
+  "interval": 900,
+  "temperature_2m": -3.2,
+  "weather_code": 0,
+  "cloud_cover": 6,
+  "precipitation": 0.0,
+  "rain": 0.0,
+  "snowfall": 0.0,
+  "is_day": 0,
+  "wind_speed_10m": 12.2,
+  "utc_offset_seconds": 32400,
+  "tz_abbr": "GMT+9",
+  "sunrise": "2027-01-02T07:36",
+  "sunset": "2027-01-02T17:23",
+  "at": "2027-01-02T11:18:00+00:00"
+ },
+ "air": {
+  "us_aqi": 53,
+  "pm2_5": 7.9,
+  "pm10": 10.6,
+  "at": "2027-01-02T11:18:00+00:00"
+ },
+ "arxiv": {
+  "papers": [
+   {
+    "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+    "id": "2612.51164v1"
+   },
+   {
+    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+    "id": "2612.51148v1"
+   },
+   {
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "id": "2612.51130v1"
+   },
+   {
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "id": "2612.51122v1"
+   },
+   {
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+    "id": "2612.51117v1"
+   },
+   {
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "id": "2612.51114v1"
+   },
+   {
+    "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+    "id": "2612.51113v1"
+   },
+   {
+    "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+    "id": "2612.51103v1"
+   },
+   {
+    "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+    "id": "2612.51096v1"
+   },
+   {
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "id": "2612.51084v1"
+   },
+   {
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "id": "2612.51060v1"
+   },
+   {
+    "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+    "id": "2612.51058v1"
+   },
+   {
+    "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+    "id": "2612.51048v1"
+   },
+   {
+    "title": "Performant and transportable risk models for coronary heart disease from EHR data",
+    "id": "2612.51038v1"
+   }
+  ],
+  "at": "2027-01-02T11:18:00+00:00"
+ },
+ "location": {
+  "city": "Daegu",
+  "country": "South Korea",
+  "country_code": "KR",
+  "lat": 35.6965,
+  "lon": 128.456,
+  "tz": "Asia/Seoul",
+  "population": 2400000,
+  "elevation": 60,
+  "dgist": true,
+  "campus": {
+   "zone": "dorms"
+  },
+  "source": "phone",
+  "reported": "2027-01-02T11:18:13+00:00"
+ },
+ "at": "2027-01-02T11:18:00+00:00"
+}
